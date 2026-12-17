@@ -6,3 +6,6 @@ expo-env.d.ts
 .env
 .env.local
 # @end expo-cli
+
+# dependencies — 초기 커밋에 포함된 node_modules 가 다시 올라가지 않도록 합니다.
+node_modules/
